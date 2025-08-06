@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Mansion Flora Real",
+        "price": "250,000",
+        "detail": "Propiedad ubicada en Las Casuarinas, perfecta para toda la familia",
+        "image": "../img/c1.png"
+    },
+    {
+        "name": "Mansion Jardin Priva",
+        "price": "370,000",
+        "detail": "Una de nuestras propiedades de lujo con un precio cómodo",
+        "image": "../img/c2.png"
+    },
+    {
+        "name": "Mansion Manglar Álamos",
+        "price": "185,000",
+        "detail": "Propiedad perfecta para una persona o un pequeño grupo de amigos",
+        "image": "../img/c3.png"
+    },
+    {
+        "name": "Mansion Flora Real",
+        "price": "250,000",
+        "detail": "Propiedad ubicada en Las Casuarinas, perfecta para toda la familia",
+        "image": "../img/c1.png"
+    },
+    {
+        "name": "Mansion Jardin Priva",
+        "price": "370,000",
+        "detail": "Una de nuestras propiedades de lujo con un precio cómodo",
+        "image": "../img/c2.png"
+    }, 
+    {
+        "name": "Mansion Manglar Álamos",
+        "price": "185,000",
+        "detail": "Propiedad perfecta para una persona o un pequeño grupo de amigos",
+        "image": "../img/c3.png"
+    }
+]
